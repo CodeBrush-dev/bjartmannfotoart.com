@@ -1,0 +1,2 @@
+# bjartmannfotoart.com
+bjartmannfotoart.com
